@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [[General Diet|General Diet]]
-  - [[Mass Gain|Mass Gain#mass-gain]]
+  - [[Mass Gain|General Diet#mass-gain]]
     - [Some Mass Gain Tips](#some-mass-gain-tips)
   - [Fat Loss](#fat-loss)
     - [Having a healthy relationship with food/eating](#having-a-healthy-relationship-with-foodeating)
