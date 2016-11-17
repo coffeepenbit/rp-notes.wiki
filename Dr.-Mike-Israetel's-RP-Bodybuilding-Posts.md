@@ -1,6 +1,4 @@
-# Dr. Mike Israetel's RP Bodybuilding Posts
-
-## Table of Contents
+# Table of Contents
 
 - [General Diet](#general-diet)
   - [Mass Gain](#mass-gain)
