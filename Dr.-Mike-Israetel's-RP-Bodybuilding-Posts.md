@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [General Diet](#general-diet)
+- [General Diet|General Diet]
   - [Mass Gain](#mass-gain)
     - [Some Mass Gain Tips](#some-mass-gain-tips)
   - [Fat Loss](#fat-loss)
