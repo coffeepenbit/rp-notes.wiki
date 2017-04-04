@@ -1,5 +1,6 @@
 # Table of Contents
 
+- [[RP Training Blog Posts]]
 - [[General Diet|General Diet]]
   - [[Mass Gain|General Diet#mass-gain]]
     - [[Some Mass Gain Tips|General Diet#some-mass-gain-tips]]
